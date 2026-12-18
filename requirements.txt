@@ -1,0 +1,9 @@
+# Kaggle (GPU T4) already provides most of these; versions are not pinned.
+torch
+torchvision
+transformers
+scikit-learn
+pandas
+numpy
+matplotlib
+pillow
