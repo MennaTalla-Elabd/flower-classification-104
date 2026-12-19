@@ -56,7 +56,8 @@ Reproducibility: fixed seed 42, saved split indices and CSVs, and a fixed class-
 
 ## Checkpoints
 
-Trained CNN checkpoints are too large for GitHub. Download link: **TODO - add Google Drive / Kaggle link here**. No adapter weights were trained for Qwen2-VL (model id above).
+Trained CNN checkpoints are too large for GitHub. Download link: https://drive.google.com/drive/folders/11nWXydEcfaozpZVIAp4SqH4y8RHtSPOU
+. No adapter weights were trained for Qwen2-VL (model id above).
 
 ## Team
 
